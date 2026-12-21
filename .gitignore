@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local data and exports (local-first agent data stays on device)
+*.local.json
+exports/
+
+# Logs and caches
+*.log
+.cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
+
+
+
+
